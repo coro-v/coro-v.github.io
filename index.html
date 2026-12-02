@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CORO-V: Consistent Orientations of Multiple Objects in Video</title>
+<meta name="description" content="CORO-V: Consistent Orientations of Multiple Objects in Video">
+<meta name="keywords" content="CORO-V, object orientation, video, multi-object, CORO-58K, CORO-Bench">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="CORO-V: Consistent Orientations of Multiple Objects in Video">
+<meta property="og:image" content="assets/img/teaser.jpg">
+<link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+<link rel="stylesheet" href="assets/vendor/bulma.min.css">
+<link rel="stylesheet" href="assets/vendor/academicons.min.css">
+<link rel="stylesheet" href="assets/vendor/index.css">
+<link rel="stylesheet" href="assets/coro.css?v=10">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<section class="hero">
+    <div class="hero-body">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered">
+                <div class="column has-text-centered">
+                    <h1 class="title is-1 publication-title">CORO-V: Consistent Orientations of Multiple Objects in Video</h1>
+                    <div class="is-size-5 publication-authors">
+                        <span class="author-block"><a href="https://tahakoleilat.github.io/">Taha Koleilat</a><sup>2,*</sup>,</span>
+<span class="author-block">Alborz Rezazadeh Sereshkeh<sup>1</sup>,</span>
+<span class="author-block"><a href="https://www.amazon.science/author/srinivas-parthasarathy">Srinivas Parthasarathy</a><sup>1</sup>,</span>
+<span class="author-block"><a href="https://www.amazon.science/author/sowndarya-sundar">Sowndarya Sundar</a><sup>1</sup>,</span>
+<span class="author-block"><a href="https://www.bu.edu/cs/profiles/bryan-plummer/">Bryan A. Plummer</a><sup>1</sup>,</span>
+<span class="author-block"><a href="https://www.amazon.science/author/kah-kuen-fu">Kah Kuen Fu</a><sup>1</sup>,</span>
+<span class="author-block"><a href="https://www.amazon.science/author/jim-thomas">Jim Thomas</a><sup>1</sup>,</span>
+<span class="author-block"><a href="https://samir55.github.io/">Ahmed Abdelreheem</a><sup>1</sup></span>
+
+                    </div>
+                    <div class="is-size-5 publication-authors">
+                        <span class="author-block"><sup>1</sup>Amazon, </span>
+                        <span class="author-block"><sup>2</sup>Concordia University</span>
+                    </div>
+                    <div class="is-size-7 publication-authors">
+                        <span class="author-block"><sup>*</sup>Work done during an internship at Amazon.</span>
+                    </div>
+                    <div class="column has-text-centered">
+                        <div class="publication-links">
+                            <span class="link-block">
+                                <a href="#" class="external-link button is-normal is-rounded is-dark">
+                                    <span class="icon"><svg class="svg-inline--fa fa-file-pdf fa-w-12" aria-hidden="true" focusable="false" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path fill="currentColor" d="M181.9 256.1c-5-16-4.9-46.9-2-46.9 8.4 0 7.6 36.9 2 46.9zm-1.7 47.2c-7.7 20.2-17.3 43.3-28.4 62.7 18.3-7 39-17.2 62.9-21.9-12.7-9.6-24.9-23.4-34.5-40.8zM86.1 428.1c0 .8 13.2-5.4 34.9-40.2-6.7 6.3-29.1 24.5-34.9 40.2zM248 160h136v328c0 13.3-10.7 24-24 24H24c-13.3 0-24-10.7-24-24V24C0 10.7 10.7 0 24 0h200v136c0 13.2 10.8 24 24 24zm-8 171.8c-20-12.2-33.3-29-42.7-53.8 4.5-18.5 11.6-46.6 6.2-64.2-4.7-29.4-42.4-26.5-47.8-6.8-5 18.3-.4 44.1 8.1 77-11.6 27.6-28.7 64.6-40.8 85.8-.1 0-.1.1-.2.1-27.1 13.9-73.6 44.5-54.5 68 5.6 6.9 16 10 21.5 10 17.9 0 35.7-18 61.1-61.8 25.8-8.5 54.1-19.1 79-23.2 21.7 11.8 47.1 19.5 64 19.5 29.2 0 31.2-32 19.7-43.4-13.9-13.6-54.3-9.7-73.6-7.2zM377 105L279 7c-4.5-4.5-10.6-7-17-7h-6v128h128v-6.1c0-6.3-2.5-12.4-7-16.9zm-74.1 255.3c4.1-2.7-2.5-11.9-42.8-9 37.1 15.8 42.8 9 42.8 9z"/></svg></span><span>Paper</span>
+                                </a>
+                            </span>
+                            <span class="link-block">
+                                <a href="#" class="external-link button is-normal is-rounded is-dark">
+                                    <span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span>
+                                </a>
+                            </span>
+                            <span class="link-block">
+                                <a href="#qualitative" class="button is-normal is-rounded is-dark">
+                                    <span class="icon"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4 5h11a2 2 0 0 1 2 2v2.5l4-2.5v10l-4-2.5V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg></span><span>More Qualitative Results</span>
+                                </a>
+                            </span>
+                            <span class="link-block">
+                                <a href="#citation" class="button is-normal is-rounded is-dark">
+                                    <span class="icon"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6 17h3l2-4V7H5v6h3l-2 4zm8 0h3l2-4V7h-6v6h3l-2 4z"/></svg></span><span>Citation</span>
+                                </a>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section class="reel-wrap" id="wild">
+  <div class="reel" aria-label="CORO-V on in-the-wild videos"><div class="reel-track"><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_09.jpg" aria-label="Two cyclists crossing paths" data-src="assets/wild/wild_09.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_11.jpg" aria-label="Wild horses running across a plain" data-src="assets/wild/wild_11.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_15.jpg" aria-label="Pedestrians crossing a street junction" data-src="assets/wild/wild_15.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_05.jpg" aria-label="Lions walking through tall grass" data-src="assets/wild/wild_05.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_03.jpg" aria-label="Giraffes and zebras at a watering hole" data-src="assets/wild/wild_03.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_06.jpg" aria-label="Sea turtle over a coral seabed" data-src="assets/wild/wild_06.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_14.jpg" aria-label="Canada geese family by a pond" data-src="assets/wild/wild_14.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_07.jpg" aria-label="Motorboat curving across a bay (aerial)" data-src="assets/wild/wild_07.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_13.jpg" aria-label="Flamingos walking in shallow water" data-src="assets/wild/wild_13.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_10.jpg" aria-label="Humanoid robot in a test arena" data-src="assets/wild/wild_10.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_01.jpg" aria-label="Penguin colony on a beach" data-src="assets/wild/wild_01.mp4"></video></div><div class="reel-card"><video muted loop playsinline preload="none" poster="assets/wild/wild_12.jpg" aria-label="Flock of sheep walking in a meadow" data-src="assets/wild/wild_12.mp4"></video></div></div><button class="reel-edge prev" type="button" aria-label="Previous video"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="reel-edge next" type="button" aria-label="Next video"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  <div class="reel-ui">
+    <button class="reel-btn prev" type="button" aria-label="Previous video"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="reel-dots" role="tablist" aria-label="Choose a video"></div>
+    <button class="reel-btn next" type="button" aria-label="Next video"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="reel-btn toggle" type="button" aria-label="Pause" aria-pressed="false">
+      <svg class="i-pause" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx="1"/><rect x="7.4" y="1.5" width="2.6" height="9" rx="1"/></svg>
+      <svg class="i-play" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M3 1.6v8.8a.6.6 0 0 0 .9.5l7-4.4a.6.6 0 0 0 0-1L3.9 1.1a.6.6 0 0 0-.9.5z"/></svg>
+    </button>
+  </div>
+  <p class="reel-cap">CORO-V on internet videos never seen during training, using off-the-shelf Grounding DINO boxes and ByteTrack tracks.</p>
+</section>
+        <div class="axis-divider" aria-hidden="true"><span></span><i class="f"></i><i class="r"></i><i class="u"></i><span></span></div>
+        <div class="container is-max-desktop teaser-fig"><figure class="figure">
+    <img src="assets/img/teaser.jpg" alt="CORO-V overview: input boxes and tracks, joint multi-object decoding, and output orientations." width="2400" height="908">
+  </figure>
+  <figcaption><b>Multi-object orientation in videos.</b> <i>Left:</i> given a video with object boxes and tracks,
+  CORO-V estimates the orientation of every object in every frame across diverse categories and scenes,
+  decoding each object jointly in the context of the other objects (dotted edges) and linking observations
+  over time (dashed arrows). <i>Top right:</i> single-crop models miss scene and inter-object context (I) and
+  can change orientation abruptly between frames (II). <i>Bottom right:</i> examples from our large-scale,
+  diverse object orientation video dataset.</figcaption></div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+            <div class="column is-four-fifths">
+                <h2 class="title is-3">Abstract</h2>
+                <div class="content has-text-justified">
+                    <p>The orientations of objects in a video are not independent: the surrounding scene and the other objects provide cues about an object's orientation, and the way it changes over time provides another. Current orientation foundation models use neither cue: they estimate each object from a crop and relate at most two of its views. We introduce <b>CORO-V</b> (<b>C</b>onsistent <b>OR</b>ientations of <b>O</b>bjects in <b>V</b>ideo), a model for multi-object orientation estimation in video that exploits both cues. Given object boxes and tracks, CORO-V decodes all objects of a frame from one shared encoding and learns to infer each object from the rest of the scene. It also predicts how each object rotates between frames, supervised by aligning its 3D points. It then selects, along each track, the orientations that agree with these rotations. To train CORO-V, we build CORO-58K, which brings existing datasets and new synthetic multi-object videos under one semantic convention, with 33.3M annotations over 58.3K videos and 862 classes. To evaluate it, we introduce CORO-Bench, comprising 2,154 real videos from nine datasets, with consistency metrics that score orientation and its change over time jointly. On CORO-Bench, CORO-V achieves state-of-the-art results, reducing the consistent median error by 11.6° and increasing consistent accuracy by 17.1 points over the best baselines trained on the same data. It runs an order of magnitude faster than prior orientation models on frames with many objects. CORO-V is also useful for downstream tasks: given as text, its orientations improve the spatial reasoning of three frozen vision–language models by 11.5 points on average over Orient Anything V2 cues.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="method">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered">
+            <div class="column">
+                <div class="content">
+                    <h2 class="title is-3 has-text-centered">Method</h2>
+                    <figure class="figure">
+        <img src="assets/img/method.jpg" alt="CORO-V architecture overview." width="2400" height="655" loading="lazy">
+      </figure>
+      <figcaption><b>Overview of CORO-V.</b> (a) CORO-V decodes the orientations of all objects in a window from a
+      shared encoding of its frames. Synchronization then selects, for each track, orientations that agree with the
+      relative rotations, anchored to the previous window. (b) Each proposal reads its frame and the other objects.
+      During training, one object is masked.</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered">
+            <div class="column">
+                <div class="content">
+                    <h2 class="title is-3 has-text-centered">CORO-58K and CORO-Bench</h2>
+                    <div class="data-grid">
+      <div class="data-card"><h3>CORO-58K <small>training</small></h3>
+        <div class="kv"><div><b>58.3K</b><span>videos</span></div><div><b>33.3M</b><span>annotations</span></div><div><b>862</b><span>classes</span></div></div>
+        <p>Existing datasets and new synthetic multi-object videos from 35 sources across five domains.</p></div>
+      <div class="data-card"><h3>CORO-Bench <small>evaluation</small></h3>
+        <div class="kv"><div><b>2,154</b><span>real videos</span></div><div><b>9</b><span>datasets</span></div><div><b>702.6K</b><span>annotations</span></div></div>
+        <p>Consistency metrics that score orientation and its change over time jointly.</p></div>
+    </div><div class="synth"><h3 class="center sub-h">Synthetic multi-object videos</h3><p class="synth-lead">Labeled real videos show few moving categories, mostly people and vehicles. CORO-58K adds synthetic multi-object indoor videos, including moving humans, labeled from the simulated object poses.</p><div class="synth-grid"><figure><video src="assets/videos/synth/lo_11.mp4" poster="assets/videos/synth/lo_11.jpg" muted loop playsinline autoplay preload="metadata" width="960" height="540" aria-label="Indoor scene: CORO-58K synthetic training clip with ground-truth axes"></video></figure><figure><video src="assets/videos/synth/t7810_cut.mp4" poster="assets/videos/synth/t7810_cut.jpg" muted loop playsinline autoplay preload="metadata" width="960" height="540" aria-label="Indoor scene: CORO-58K synthetic training clip with ground-truth axes"></video></figure><figure><video src="assets/videos/synth/dimos_15.mp4" poster="assets/videos/synth/dimos_15.jpg" muted loop playsinline autoplay preload="metadata" width="960" height="540" aria-label="Moving human: CORO-58K synthetic training clip with ground-truth axes"></video></figure></div><div class="legend center-legend"><span><i class="c-front"></i>front</span><span><i class="c-right"></i>right</span><span><i class="c-up"></i>up</span></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered">
+            <div class="column">
+                <div class="content">
+                    <h2 class="title is-3 has-text-centered">Results</h2>
+                    <p class="lead center">CAcc@15° counts a pair of consecutive frames as correct only if both orientations are within 15° and the rotation between them is within 7.5°.</p>
+    <h3 class="center chart-h">Consistent accuracy (CAcc@15°, %) on CORO-Bench</h3>
+    <svg class="chart" viewBox="0 0 1000 330" role="img" aria-label="Consistent accuracy per dataset"><line class="grid-l" x1="40" x2="1000" y1="278.0" y2="278.0"/><text class="cs" x="32" y="282.0" text-anchor="end">0</text><line class="grid-l" x1="40" x2="1000" y1="213.5" y2="213.5"/><text class="cs" x="32" y="217.5" text-anchor="end">25</text><line class="grid-l" x1="40" x2="1000" y1="149.0" y2="149.0"/><text class="cs" x="32" y="153.0" text-anchor="end">50</text><line class="grid-l" x1="40" x2="1000" y1="84.5" y2="84.5"/><text class="cs" x="32" y="88.5" text-anchor="end">75</text><line class="grid-l" x1="40" x2="1000" y1="20.0" y2="20.0"/><text class="cs" x="32" y="24.0" text-anchor="end">100</text><rect class="b-off" x="54.6" y="243.2" width="19.4" height="34.8" rx="2"/><rect class="b-coro" x="77.4" y="185.1" width="19.4" height="92.9" rx="2"/><rect class="b-ours" x="100.2" y="127.8" width="19.4" height="150.2" rx="2"/><text class="cv strong" x="110.0" y="122.8" text-anchor="middle">58</text><text class="cl" x="88.0" y="300" text-anchor="middle">Overall</text><rect class="b-off" x="150.6" y="217.4" width="19.4" height="60.6" rx="2"/><rect class="b-coro" x="173.4" y="107.5" width="19.4" height="170.5" rx="2"/><rect class="b-ours" x="196.2" y="83.7" width="19.4" height="194.3" rx="2"/><text class="cv strong" x="206.0" y="78.7" text-anchor="middle">75</text><text class="cl" x="184.0" y="300" text-anchor="middle">3DPW</text><rect class="b-off" x="246.6" y="258.1" width="19.4" height="19.9" rx="2"/><rect class="b-coro" x="269.4" y="205.5" width="19.4" height="72.5" rx="2"/><rect class="b-ours" x="292.2" y="187.4" width="19.4" height="90.6" rx="2"/><text class="cv strong" x="302.0" y="182.4" text-anchor="middle">35</text><text class="cl" x="280.0" y="300" text-anchor="middle">EgoBody</text><rect class="b-off" x="342.6" y="232.1" width="19.4" height="45.9" rx="2"/><rect class="b-coro" x="365.4" y="230.5" width="19.4" height="47.5" rx="2"/><rect class="b-ours" x="388.2" y="186.9" width="19.4" height="91.1" rx="2"/><text class="cv strong" x="398.0" y="181.9" text-anchor="middle">35</text><text class="cl" x="376.0" y="300" text-anchor="middle">PFERD</text><rect class="b-off" x="438.6" y="264.1" width="19.4" height="13.9" rx="2"/><rect class="b-coro" x="461.4" y="177.1" width="19.4" height="100.9" rx="2"/><rect class="b-ours" x="484.2" y="172.2" width="19.4" height="105.8" rx="2"/><text class="cv strong" x="494.0" y="167.2" text-anchor="middle">41</text><text class="cl" x="472.0" y="300" text-anchor="middle">3DDogs-Lab</text><rect class="b-off" x="534.6" y="246.0" width="19.4" height="32.0" rx="2"/><rect class="b-coro" x="557.4" y="136.4" width="19.4" height="141.6" rx="2"/><rect class="b-ours" x="580.2" y="84.0" width="19.4" height="194.0" rx="2"/><text class="cv strong" x="590.0" y="79.0" text-anchor="middle">75</text><text class="cl" x="568.0" y="300" text-anchor="middle">nuScenes†</text><rect class="b-off" x="630.6" y="256.8" width="19.4" height="21.2" rx="2"/><rect class="b-coro" x="653.4" y="167.6" width="19.4" height="110.4" rx="2"/><rect class="b-ours" x="676.2" y="127.6" width="19.4" height="150.4" rx="2"/><text class="cv strong" x="686.0" y="122.6" text-anchor="middle">58</text><text class="cl" x="664.0" y="300" text-anchor="middle">ONCE†</text><rect class="b-off" x="726.6" y="253.0" width="19.4" height="25.0" rx="2"/><rect class="b-coro" x="749.4" y="226.4" width="19.4" height="51.6" rx="2"/><rect class="b-ours" x="772.2" y="47.1" width="19.4" height="230.9" rx="2"/><text class="cv strong" x="782.0" y="42.1" text-anchor="middle">90</text><text class="cl" x="760.0" y="300" text-anchor="middle">A2D2</text><rect class="b-off" x="822.6" y="241.1" width="19.4" height="36.9" rx="2"/><rect class="b-coro" x="845.4" y="174.8" width="19.4" height="103.2" rx="2"/><rect class="b-ours" x="868.2" y="129.7" width="19.4" height="148.3" rx="2"/><text class="cv strong" x="878.0" y="124.7" text-anchor="middle">58</text><text class="cl" x="856.0" y="300" text-anchor="middle">DAIR-V2X†</text><rect class="b-off" x="918.6" y="219.7" width="19.4" height="58.3" rx="2"/><rect class="b-coro" x="941.4" y="240.1" width="19.4" height="37.9" rx="2"/><rect class="b-ours" x="964.2" y="132.5" width="19.4" height="145.5" rx="2"/><text class="cv strong" x="974.0" y="127.5" text-anchor="middle">56</text><text class="cl" x="952.0" y="300" text-anchor="middle">Objectron</text></svg>
+    <div class="chart-legend"><span><i class="b-off"></i>Orient Anything V2 + KF (off-the-shelf)</span><span><i class="b-coro"></i>Orient Anything V2 + KF (trained on CORO-58K)</span><span><i class="b-ours"></i>CORO-V</span></div>
+    <details class="full-table"><summary>Full results table</summary>
+      <div class="table-wrap"><table class="results"><thead><tr><th rowspan="2">Method</th><th colspan="2" class="ov">Overall</th><th colspan="2">3DPW</th><th colspan="2">EgoBody</th><th colspan="2">PFERD</th><th colspan="2">3DDogs-Lab</th><th colspan="2">nuScenes†</th><th colspan="2">ONCE†</th><th colspan="2">A2D2</th><th colspan="2">DAIR-V2X†</th><th colspan="2">Objectron</th></tr><tr class="sub"><th class="ov">CMed ↓</th><th class="ov">CAcc ↑</th><th>CMed ↓</th><th>CAcc ↑</th><th>CMed ↓</th><th>CAcc ↑</th><th>CMed ↓</th><th>CAcc ↑</th><th>CMed ↓</th><th>CAcc ↑</th><th>CMed ↓</th><th>CAcc ↑</th><th>CMed ↓</th><th>CAcc ↑</th><th>CMed ↓</th><th>CAcc ↑</th><th>CMed ↓</th><th>CAcc ↑</th><th>CMed ↓</th><th>CAcc ↑</th></tr></thead><tbody><tr><td>OriAny.V1</td><td class="ov">58.9</td><td class="ov">25.7</td><td>24.3</td><td>25.5</td><td>32.9</td><td>15.8</td><td>47.4</td><td>7.2</td><td>69.8</td><td>4.8</td><td>80.3</td><td>23.0</td><td>103.4</td><td>26.1</td><td>9.7</td><td>75.0</td><td>136.1</td><td>23.9</td><td>26.0</td><td>29.6</td></tr><tr><td>OriAny.V2</td><td class="ov">81.2</td><td class="ov">13.0</td><td>30.4</td><td>22.2</td><td>38.3</td><td>7.9</td><td>24.6</td><td>16.1</td><td>29.4</td><td>5.0</td><td>95.9</td><td>13.0</td><td>166.0</td><td>8.4</td><td>175.3</td><td>9.6</td><td>148.1</td><td>14.4</td><td>23.1</td><td>20.8</td></tr><tr><td>OriAny.V2 + KF</td><td class="ov">80.1</td><td class="ov">13.5</td><td>29.3</td><td>23.5</td><td>38.2</td><td>7.7</td><td>24.3</td><td>17.8</td><td>30.0</td><td>5.4</td><td>94.2</td><td>12.4</td><td>164.6</td><td>8.2</td><td>175.2</td><td>9.7</td><td>142.3</td><td>14.3</td><td>22.7</td><td>22.6</td></tr><tr><td>Qwen3-VL-8B</td><td class="ov">87.3</td><td class="ov">15.3</td><td>85.8</td><td>8.0</td><td>73.9</td><td>4.2</td><td>110.0</td><td>1.4</td><td>62.2</td><td>4.9</td><td>123.7</td><td>8.7</td><td>86.1</td><td>21.5</td><td>151.7</td><td>27.8</td><td>68.8</td><td>26.6</td><td>23.2</td><td>34.8</td></tr><tr class="group"><td colspan="21">Trained on CORO-58K</td></tr><tr><td>OriAny.V1*</td><td class="ov">23.4</td><td class="ov">36.9</td><td>13.2</td><td>56.9</td><td>21.2</td><td>25.4</td><td>23.3</td><td>18.1</td><td>21.2</td><td>27.5</td><td>15.5</td><td>48.4</td><td>36.8</td><td>37.8</td><td>26.0</td><td>42.5</td><td>33.5</td><td>38.2</td><td>19.7</td><td>37.2</td></tr><tr><td>OriAny.V2*</td><td class="ov">24.6</td><td class="ov">34.7</td><td>12.5</td><td>62.7</td><td>19.9</td><td>27.4</td><td>23.7</td><td>17.6</td><td>17.6</td><td>35.3</td><td>13.4</td><td>53.1</td><td>21.7</td><td>42.5</td><td>59.0</td><td>19.7</td><td>22.0</td><td>40.5</td><td>31.3</td><td>13.8</td></tr><tr><td>OriAny.V2* + KF</td><td class="ov">24.6</td><td class="ov">36.0</td><td>11.7</td><td>66.1</td><td>19.7</td><td>28.1</td><td>23.4</td><td>18.4</td><td>17.1</td><td>39.1</td><td>12.7</td><td>54.9</td><td>22.1</td><td>42.8</td><td>57.6</td><td>20.0</td><td>25.9</td><td>40.0</td><td>31.0</td><td>14.7</td></tr><tr><td>Cube R-CNN*</td><td class="ov">58.0</td><td class="ov">23.1</td><td>34.5</td><td>13.8</td><td>26.3</td><td>16.2</td><td>94.3</td><td>0.9</td><td>133.9</td><td>9.2</td><td>43.1</td><td>30.7</td><td>79.1</td><td>26.3</td><td>9.4</td><td>75.3</td><td>44.0</td><td>31.9</td><td>57.1</td><td>4.0</td></tr><tr><td>WildDet3D*</td><td class="ov">37.1</td><td class="ov">25.7</td><td>20.1</td><td>30.0</td><td>24.0</td><td>23.9</td><td>40.6</td><td>6.7</td><td>20.7</td><td>22.5</td><td>49.2</td><td>23.9</td><td>58.9</td><td>27.7</td><td>10.1</td><td>65.8</td><td>76.1</td><td>19.9</td><td>34.6</td><td>10.8</td></tr><tr><td>Qwen3-VL-8B*</td><td class="ov">28.9</td><td class="ov">41.1</td><td>13.5</td><td>51.4</td><td>26.3</td><td>19.1</td><td>47.8</td><td>13.1</td><td>17.7</td><td>40.3</td><td>20.3</td><td>44.2</td><td>19.1</td><td>47.0</td><td class="best">3.7</td><td>90.2</td><td>88.6</td><td>30.2</td><td>22.7</td><td>34.2</td></tr><tr class="ours first"><td>CORO-V (VGGT)</td><td class="ov">13.8</td><td class="ov">52.9</td><td>11.0</td><td>66.1</td><td>18.4</td><td>32.6</td><td>21.8</td><td>27.5</td><td class="best">15.6</td><td class="best">46.6</td><td>7.8</td><td>64.3</td><td>11.9</td><td>54.0</td><td>4.1</td><td class="best">92.7</td><td>12.4</td><td>52.5</td><td>20.7</td><td>39.8</td></tr><tr class="ours"><td>CORO-V (VGGT-Ω)</td><td class="ov best">11.8</td><td class="ov best">58.2</td><td class="best">9.7</td><td class="best">75.3</td><td class="best">16.8</td><td class="best">35.1</td><td class="best">18.4</td><td class="best">35.3</td><td>16.4</td><td>41.0</td><td class="best">5.5</td><td class="best">75.2</td><td class="best">9.6</td><td class="best">58.3</td><td>9.2</td><td>89.5</td><td class="best">8.2</td><td class="best">57.5</td><td class="best">12.5</td><td class="best">56.4</td></tr></tbody></table></div>
+      <p class="tnote">†: front direction only. *: trained on CORO-58K. Best results are in bold.</p>
+    </details>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="qualitative">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered">
+            <div class="column">
+                <div class="content">
+                    <h2 class="title is-3 has-text-centered">Qualitative Results</h2>
+                    <div class="player tall"><div class="stage"><video class="main" muted loop playsinline controls preload="metadata" poster="assets/posters/dair_v2x_01.jpg" aria-label="DAIR-V2X comparison" src="assets/videos/dair_v2x_01.mp4"></video></div><div class="side"><p class="side-key"><b>Top</b> Orient Anything V2 + Kalman filter, trained on CORO-58K<br><b>Middle</b> CORO-V, no Kalman filter<br><b>Bottom</b> Ground truth</p><div class="legend"><span><i class="c-front"></i>front</span><span><i class="c-right"></i>right</span><span><i class="c-up"></i>up</span></div><div class="picker"><div class="picker-head"><span class="picker-title">Choose an example</span><span class="picker-nav"><button class="pnav prev" type="button" aria-label="Previous example">&#8249;</button><span class="pcount" aria-live="polite">1 / 13</span><button class="pnav next" type="button" aria-label="Next example">&#8250;</button></span></div><div class="thumbs"><button class="thumb on" type="button" data-src="assets/videos/dair_v2x_01.mp4" data-poster="assets/posters/dair_v2x_01.jpg" aria-label="DAIR-V2X comparison" aria-pressed="true"><span class="thumb-img"><img src="assets/thumbs/dair_v2x_01.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">DAIR-V2X</span></button><button class="thumb" type="button" data-src="assets/videos/a2d2_01.mp4" data-poster="assets/posters/a2d2_01.jpg" aria-label="A2D2 comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/a2d2_01.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">A2D2</span></button><button class="thumb" type="button" data-src="assets/videos/objectron_04.mp4" data-poster="assets/posters/objectron_04.jpg" aria-label="Objectron comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/objectron_04.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">Objectron</span></button><button class="thumb" type="button" data-src="assets/videos/a2d2_02.mp4" data-poster="assets/posters/a2d2_02.jpg" aria-label="A2D2 comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/a2d2_02.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">A2D2</span></button><button class="thumb" type="button" data-src="assets/videos/3dpw_01.mp4" data-poster="assets/posters/3dpw_01.jpg" aria-label="3DPW comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/3dpw_01.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">3DPW</span></button><button class="thumb" type="button" data-src="assets/videos/a2d2_03.mp4" data-poster="assets/posters/a2d2_03.jpg" aria-label="A2D2 comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/a2d2_03.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">A2D2</span></button><button class="thumb" type="button" data-src="assets/videos/3dpw_02.mp4" data-poster="assets/posters/3dpw_02.jpg" aria-label="3DPW comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/3dpw_02.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">3DPW</span></button><button class="thumb" type="button" data-src="assets/videos/dair_v2x_02.mp4" data-poster="assets/posters/dair_v2x_02.jpg" aria-label="DAIR-V2X comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/dair_v2x_02.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">DAIR-V2X</span></button><button class="thumb" type="button" data-src="assets/videos/objectron_03.mp4" data-poster="assets/posters/objectron_03.jpg" aria-label="Objectron comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/objectron_03.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">Objectron</span></button><button class="thumb" type="button" data-src="assets/videos/3ddogs_lab_01.mp4" data-poster="assets/posters/3ddogs_lab_01.jpg" aria-label="3DDogs-Lab comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/3ddogs_lab_01.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">3DDogs-Lab</span></button><button class="thumb" type="button" data-src="assets/videos/objectron_02.mp4" data-poster="assets/posters/objectron_02.jpg" aria-label="Objectron comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/objectron_02.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">Objectron</span></button><button class="thumb" type="button" data-src="assets/videos/3ddogs_lab_02.mp4" data-poster="assets/posters/3ddogs_lab_02.jpg" aria-label="3DDogs-Lab comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/3ddogs_lab_02.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">3DDogs-Lab</span></button><button class="thumb" type="button" data-src="assets/videos/objectron_01.mp4" data-poster="assets/posters/objectron_01.jpg" aria-label="Objectron comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/objectron_01.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">Objectron</span></button></div></div></div></div><div class="qual-fig"><figure class="figure">
+      <img src="assets/img/qualitative_examples.jpg" alt="Qualitative comparison between Orient Anything V2 + Kalman Filter (trained on CORO-58K) and CORO-V." width="2400" height="626" loading="lazy">
+    </figure>
+    <figcaption><b>Qualitative comparison on CORO-Bench.</b> Each example shows two consecutive frames.
+    <i>Top:</i> Orient Anything V2 + Kalman Filter (trained on CORO-58K). <i>Bottom:</i> CORO-V. Arrows show the predicted front, right (as seen when facing the object) and up
+    directions. The baseline reverses the front of objects in crowded scenes and between frames, while CORO-V stays
+    consistent with the scene and over time.</figcaption></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered">
+            <div class="column">
+                <div class="content">
+                    <h2 class="title is-3 has-text-centered">Downstream Applications</h2>
+                    <p class="subhead center">Better orientations make better spatial reasoners</p>
+    <p class="lead center">Knowing which way objects face matters for answering spatial questions, following
+    instructions and placing objects in a scene. We test one such use: written into the prompt as plain text,
+    CORO-V's orientations improve the spatial reasoning of three frozen vision–language models by 11.5 points on
+    average over Orient Anything V2 cues, on 3DSR-Bench and DSI-Bench, with no fine-tuning.</p>
+    <figure class="figure tall">
+      <img src="assets/img/qualitative_vlm.jpg" alt="Examples where CORO-V cues correct VLM answers." width="2112" height="2400" loading="lazy">
+    </figure>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="citation">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered">
+            <div class="column">
+                <div class="content">
+                    <h2 class="title is-3 has-text-centered">Citation</h2>
+                    <div class="language-css"><pre><code>@article{koleilat2026coro,
+  title   = {{CORO-V}: Consistent Orientations of Multiple Objects in Video},
+  author  = {Koleilat, Taha and Rezazadeh Sereshkeh, Alborz and
+             Parthasarathy, Srinivas and Sundar, Sowndarya and
+             Plummer, Bryan A. and Fu, Kah Kuen and Thomas, Jim and
+             Abdelreheem, Ahmed},
+  journal = {arXiv preprint},
+  year    = {2026}
+}</code></pre><button class="btn-copy" type="button">Copy BibTex</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<div class="content has-text-centered footer-note">
+    <p>Copyright © 2026 The authors.</p>
+</div>
+<script src="assets/main.js?v=10"></script>
+</body>
+</html>
