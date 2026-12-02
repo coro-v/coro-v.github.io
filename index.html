@@ -7,7 +7,7 @@
 <meta name="keywords" content="CORO-V, object orientation, video, multi-object, CORO-58K, CORO-Bench">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="CORO-V: Consistent Orientations of Multiple Objects in Video">
-<meta property="og:image" content="assets/img/teaser.jpg">
+<meta property="og:image" content="assets/teaser.jpg">
 <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
 <link rel="stylesheet" href="assets/vendor/bulma.min.css">
 <link rel="stylesheet" href="assets/vendor/academicons.min.css">
@@ -83,7 +83,7 @@
 </section>
         <div class="axis-divider" aria-hidden="true"><span></span><i class="f"></i><i class="r"></i><i class="u"></i><span></span></div>
         <div class="container is-max-desktop teaser-fig"><figure class="figure">
-    <img src="assets/img/teaser.jpg" alt="CORO-V overview: input boxes and tracks, joint multi-object decoding, and output orientations." width="2400" height="908">
+    <img src="assets/teaser.jpg" alt="CORO-V overview: input boxes and tracks, joint multi-object decoding, and output orientations." width="2400" height="908">
   </figure>
   <figcaption><b>Multi-object orientation in videos.</b> <i>Left:</i> given a video with object boxes and tracks,
   CORO-V estimates the orientation of every object in every frame across diverse categories and scenes,
@@ -114,7 +114,7 @@
                 <div class="content">
                     <h2 class="title is-3 has-text-centered">Method</h2>
                     <figure class="figure">
-        <img src="assets/img/method.jpg" alt="CORO-V architecture overview." width="2400" height="655" loading="lazy">
+        <img src="assets/method.jpg" alt="CORO-V architecture overview." width="2400" height="655" loading="lazy">
       </figure>
       <figcaption><b>Overview of CORO-V.</b> (a) CORO-V decodes the orientations of all objects in a window from a
       shared encoding of its frames. Synchronization then selects, for each track, orientations that agree with the
@@ -173,7 +173,7 @@
                 <div class="content">
                     <h2 class="title is-3 has-text-centered">Qualitative Results</h2>
                     <div class="player tall"><div class="stage"><video class="main" muted loop playsinline controls preload="metadata" poster="assets/posters/dair_v2x_01.jpg" aria-label="DAIR-V2X comparison" src="assets/videos/dair_v2x_01.mp4"></video></div><div class="side"><p class="side-key"><b>Top</b> Orient Anything V2 + Kalman filter, trained on CORO-58K<br><b>Middle</b> CORO-V, no Kalman filter<br><b>Bottom</b> Ground truth</p><div class="legend"><span><i class="c-front"></i>front</span><span><i class="c-right"></i>right</span><span><i class="c-up"></i>up</span></div><div class="picker"><div class="picker-head"><span class="picker-title">Choose an example</span><span class="picker-nav"><button class="pnav prev" type="button" aria-label="Previous example">&#8249;</button><span class="pcount" aria-live="polite">1 / 13</span><button class="pnav next" type="button" aria-label="Next example">&#8250;</button></span></div><div class="thumbs"><button class="thumb on" type="button" data-src="assets/videos/dair_v2x_01.mp4" data-poster="assets/posters/dair_v2x_01.jpg" aria-label="DAIR-V2X comparison" aria-pressed="true"><span class="thumb-img"><img src="assets/thumbs/dair_v2x_01.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">DAIR-V2X</span></button><button class="thumb" type="button" data-src="assets/videos/a2d2_01.mp4" data-poster="assets/posters/a2d2_01.jpg" aria-label="A2D2 comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/a2d2_01.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">A2D2</span></button><button class="thumb" type="button" data-src="assets/videos/objectron_04.mp4" data-poster="assets/posters/objectron_04.jpg" aria-label="Objectron comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/objectron_04.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">Objectron</span></button><button class="thumb" type="button" data-src="assets/videos/a2d2_02.mp4" data-poster="assets/posters/a2d2_02.jpg" aria-label="A2D2 comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/a2d2_02.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">A2D2</span></button><button class="thumb" type="button" data-src="assets/videos/3dpw_01.mp4" data-poster="assets/posters/3dpw_01.jpg" aria-label="3DPW comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/3dpw_01.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">3DPW</span></button><button class="thumb" type="button" data-src="assets/videos/a2d2_03.mp4" data-poster="assets/posters/a2d2_03.jpg" aria-label="A2D2 comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/a2d2_03.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">A2D2</span></button><button class="thumb" type="button" data-src="assets/videos/3dpw_02.mp4" data-poster="assets/posters/3dpw_02.jpg" aria-label="3DPW comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/3dpw_02.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">3DPW</span></button><button class="thumb" type="button" data-src="assets/videos/dair_v2x_02.mp4" data-poster="assets/posters/dair_v2x_02.jpg" aria-label="DAIR-V2X comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/dair_v2x_02.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">DAIR-V2X</span></button><button class="thumb" type="button" data-src="assets/videos/objectron_03.mp4" data-poster="assets/posters/objectron_03.jpg" aria-label="Objectron comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/objectron_03.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">Objectron</span></button><button class="thumb" type="button" data-src="assets/videos/3ddogs_lab_01.mp4" data-poster="assets/posters/3ddogs_lab_01.jpg" aria-label="3DDogs-Lab comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/3ddogs_lab_01.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">3DDogs-Lab</span></button><button class="thumb" type="button" data-src="assets/videos/objectron_02.mp4" data-poster="assets/posters/objectron_02.jpg" aria-label="Objectron comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/objectron_02.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">Objectron</span></button><button class="thumb" type="button" data-src="assets/videos/3ddogs_lab_02.mp4" data-poster="assets/posters/3ddogs_lab_02.jpg" aria-label="3DDogs-Lab comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/3ddogs_lab_02.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">3DDogs-Lab</span></button><button class="thumb" type="button" data-src="assets/videos/objectron_01.mp4" data-poster="assets/posters/objectron_01.jpg" aria-label="Objectron comparison" aria-pressed="false"><span class="thumb-img"><img src="assets/thumbs/objectron_01.jpg" alt="" loading="lazy" decoding="async"></span><span class="thumb-ds">Objectron</span></button></div></div></div></div><div class="qual-fig"><figure class="figure">
-      <img src="assets/img/qualitative_examples.jpg" alt="Qualitative comparison between Orient Anything V2 + Kalman Filter (trained on CORO-58K) and CORO-V." width="2400" height="626" loading="lazy">
+      <img src="assets/qualitative_examples.jpg" alt="Qualitative comparison between Orient Anything V2 + Kalman Filter (trained on CORO-58K) and CORO-V." width="2400" height="626" loading="lazy">
     </figure>
     <figcaption><b>Qualitative comparison on CORO-Bench.</b> Each example shows two consecutive frames.
     <i>Top:</i> Orient Anything V2 + Kalman Filter (trained on CORO-58K). <i>Bottom:</i> CORO-V. Arrows show the predicted front, right (as seen when facing the object) and up
@@ -197,7 +197,7 @@
     CORO-V's orientations improve the spatial reasoning of three frozen vision–language models by 11.5 points on
     average over Orient Anything V2 cues, on 3DSR-Bench and DSI-Bench, with no fine-tuning.</p>
     <figure class="figure tall">
-      <img src="assets/img/qualitative_vlm.jpg" alt="Examples where CORO-V cues correct VLM answers." width="2112" height="2400" loading="lazy">
+      <img src="assets/qualitative_vlm.jpg" alt="Examples where CORO-V cues correct VLM answers." width="2112" height="2400" loading="lazy">
     </figure>
                 </div>
             </div>
